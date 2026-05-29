@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Receipt Reconciler</title>
+<style>
+  body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+       max-width:760px;margin:3rem auto;padding:0 1.25rem;color:#1a1a1a}
+  h1,h2{color:#1F3864} a{color:#0563C1} .muted{color:#666;font-style:italic}
+  code{background:#f2f2f2;padding:1px 4px;border-radius:3px}
+</style>
+</head>
+<body>
+<p><a href="./index.html">&larr; Receipt Reconciler</a></p>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: 2026-05-29</p>
+<p>Receipt Reconciler (&ldquo;the App&rdquo;) is a private, internal tool operated by
+No Label Ventures (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what data
+the App accesses and how it is handled.</p>
+
+<h2>Who uses the App</h2>
+<p>The App is used solely by No Label Ventures staff to reconcile the company&rsquo;s
+own expense receipts. It is not offered to, or used by, the general public.</p>
+
+<h2>What data the App accesses</h2>
+<ul>
+  <li><strong>QuickBooks Online:</strong> read access to expense transactions (date,
+  amount, vendor/payee, category, memo, transaction type) and attachment metadata, via
+  the Intuit Accounting API. With the optional attach feature enabled, the App also
+  writes receipt files to the company&rsquo;s own QuickBooks transactions.</li>
+  <li><strong>Gmail (read-only):</strong> the App searches the connected mailboxes for
+  receipt emails matching a transaction&rsquo;s amount and date, and reads matching
+  messages and their attachments. It uses the <code>gmail.readonly</code> scope only
+  &mdash; it cannot send, modify, or delete email.</li>
+</ul>
+
+<h2>How data is stored</h2>
+<ul>
+  <li>All data is processed and stored <strong>locally on the operator&rsquo;s own
+  computer.</strong></li>
+  <li>Transaction state is kept in a local database; receipt files are saved to a local
+  folder. OAuth tokens are stored locally and are never shared.</li>
+  <li>The App runs no servers and operates no cloud infrastructure of its own.</li>
+</ul>
+
+<h2>How data is shared</h2>
+<ul>
+  <li>We do <strong>not</strong> sell, rent, or share accessed data with any third party.</li>
+  <li>Data is transmitted only directly between the operator&rsquo;s computer and the
+  official Intuit and Google APIs, over encrypted (HTTPS/TLS) connections, for the sole
+  purpose of reconciling receipts.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<ul>
+  <li>Data persists locally only as long as the operator keeps it, and can be deleted at
+  any time by removing the local database and receipt files.</li>
+  <li>Access can be revoked at any time from the Intuit and Google account security
+  settings, which invalidates the App&rsquo;s tokens.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Credentials and tokens are stored in local files with restricted permissions and are
+excluded from version control.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: ramzi@nolabel.ventures</p>
+</body>
+</html>
